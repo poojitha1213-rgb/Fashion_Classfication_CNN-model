@@ -1,4 +1,9 @@
-node_modules/
 venv/
+node_modules/
 __pycache__/
+*.pyc
+*.h5
+*.keras
+uploads/
 .env
+.DS_Store
